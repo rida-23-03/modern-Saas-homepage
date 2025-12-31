@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SaaS Landing Page</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-950 text-gray-100 font-sans">
+
+  <!-- Navbar -->
+  <nav class="sticky top-0 z-50 backdrop-blur bg-gray-950/70 border-b border-gray-800">
+    <div class="flex items-center justify-between px-8 py-5 max-w-7xl mx-auto">
+      <h1 class="text-2xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 to-purple-500">
+        NOVA
+      </h1>
+
+      <ul class="hidden md:flex gap-8 text-gray-300">
+        <li class="hover:text-white cursor-pointer transition">Features</li>
+        <li class="hover:text-white cursor-pointer transition">Pricing</li>
+        <li class="hover:text-white cursor-pointer transition">About</li>
+        <li class="hover:text-white cursor-pointer transition">Contact</li>
+      </ul>
+a
+      <button class="bg-indigo-600 px-5 py-2 rounded-lg hover:bg-indigo-700 transition shadow-lg shadow-indigo-600/30">
+        Get Started
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="max-w-7xl mx-auto px-8 py-28 grid md:grid-cols-2 gap-12 items-center">
+    <div>
+      <h2 class="text-5xl font-extrabold leading-tight">
+        Build & Scale Your  
+        <span class="text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 to-purple-500">
+          SaaS Product
+        </span>
+      </h2>
+
+      <p class="mt-6 text-gray-400 max-w-lg">
+        All-in-one platform to manage users, analytics, payments, and growth.
+      </p>
+
+      <div class="mt-10 flex gap-4">
+        <button class="bg-indigo-600 px-6 py-3 rounded-lg hover:bg-indigo-700 transition shadow-lg shadow-indigo-600/30">
+          Start Free Trial
+        </button>
+        <button class="border border-gray-700 px-6 py-3 rounded-lg hover:bg-gray-800 transition">
+          View Demo
+        </button>
+      </div>
+    </div>
+
+    <!-- IMAGE REPLACED HERE -->
+    <div class="bg-gray-900 rounded-2xl p-8 shadow-2xl border border-gray-800">
+      <img
+        src="https://images.unsplash.com/photo-1551288049-bebda4e38f71"
+        alt="Dashboard Preview"
+        class="w-full h-48 object-cover rounded-xl"
+      />
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="bg-gray-900 py-20">
+    <div class="max-w-7xl mx-auto px-8">
+      <h3 class="text-3xl font-bold text-center mb-12">
+        Powerful Features
+      </h3>
+
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="bg-gray-800 p-6 rounded-xl transition hover:-translate-y-2 hover:shadow-xl hover:shadow-indigo-500/20">
+          <h4 class="text-xl font-semibold mb-3">📊 Analytics</h4>
+          <p class="text-gray-400">
+            Track users, revenue, and performance in real-time.
+          </p>
+        </div>
+
+        <div class="bg-gray-800 p-6 rounded-xl transition hover:-translate-y-2 hover:shadow-xl hover:shadow-indigo-500/20">
+          <h4 class="text-xl font-semibold mb-3">⚡ Automation</h4>
+          <p class="text-gray-400">
+            Automate workflows and reduce manual work.
+          </p>
+        </div>
+
+        <div class="bg-gray-800 p-6 rounded-xl transition hover:-translate-y-2 hover:shadow-xl hover:shadow-indigo-500/20">
+          <h4 class="text-xl font-semibold mb-3">🔒 Security</h4>
+          <p class="text-gray-400">
+            Enterprise-grade security for your data.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section class="py-20">
+    <div class="max-w-7xl mx-auto px-8">
+      <h3 class="text-3xl font-bold text-center mb-12">
+        Simple Pricing
+      </h3>
+
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="border border-gray-800 p-8 rounded-xl hover:-translate-y-2 transition">
+          <h4 class="text-xl font-semibold mb-4">Starter</h4>
+          <p class="text-4xl font-bold mb-4">$0</p>
+          <p class="text-gray-400 mb-6">Basic features for individuals</p>
+          <button class="w-full bg-indigo-600 py-3 rounded-lg">
+            Choose Plan
+          </button>
+        </div>
+
+        <div class="bg-gradient-to-br from-indigo-600 to-purple-600 p-8 rounded-xl scale-105 shadow-2xl">
+          <h4 class="text-xl font-semibold mb-4">Pro</h4>
+          <p class="text-4xl font-bold mb-4">$29</p>
+          <p class="mb-6">Perfect for growing teams</p>
+          <button class="w-full bg-black py-3 rounded-lg">
+            Choose Plan
+          </button>
+        </div>
+
+        <div class="border border-gray-800 p-8 rounded-xl hover:-translate-y-2 transition">
+          <h4 class="text-xl font-semibold mb-4">Enterprise</h4>
+          <p class="text-4xl font-bold mb-4">$99</p>
+          <p class="text-gray-400 mb-6">Advanced solutions for companies</p>
+          <button class="w-full bg-indigo-600 py-3 rounded-lg">
+            Choose Plan
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="bg-gradient-to-r from-indigo-600 to-purple-600 py-20 text-center">
+    <h3 class="text-4xl font-bold mb-6">
+      Ready to launch your SaaS?
+    </h3>
+    <button class="bg-black px-8 py-4 rounded-lg text-lg hover:scale-105 transition">
+      Get Started Today
+    </button>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 py-8 text-center text-gray-400">
+    © 2025 SaaSify. All rights reserved.
+  </footer>
+
+</body>
+</html>
